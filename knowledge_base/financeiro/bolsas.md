@@ -6,7 +6,7 @@ metadados:
 
 # Edital 002/2026: Concessão de Bolsas Sociais para descontos de Estudo na Educação Básica para o Ano Letivo de 2026
 
-Este documento detalha o processo de concessão de Bolsas Sociais e de descontos para Estudar no Colégio Nossa Senhora do Amparo (CNSA) para o ano letivo de 2026.
+Este documento detalha o processo de concessão de Bolsas Sociais e de descontos para Estudar no Colégio Nossa Senhora do Amparo (CNSA) para o ano letivo de 2027.
 
 O Colégio Nossa Senhora do Amparo (CNSA), com sede na Av. Agamenon Magalhães, 167, Centro, Surubim (PE), é uma entidade beneficente de Assistência Social (CEBAS). Este edital torna público o processo de concessão de bolsas de estudo para candidatos que comprovem situação socioeconômica de vulnerabilidade social, com base na Lei Complementar nº 187 de 2021.
 
@@ -15,7 +15,7 @@ O Colégio Nossa Senhora do Amparo (CNSA), com sede na Av. Agamenon Magalhães, 
 - **Objetivo:** O edital regula a concessão de bolsas sociais de estudo do Colégio Nossa Senhora do Amparo em Surubim/PE para o ano de 2026.
 - **Finalidade:** O programa de Bolsa de Estudos visa proporcionar a alunos em situação de vulnerabilidade social a oportunidade de um ensino de qualidade.
 - **Cobertura da Bolsa:** A bolsa de estudo cobre apenas o valor da mensalidade, não incluindo atividades extracurriculares e material didático.
-- **Vigência:** A bolsa tem vigência exclusiva para o ano letivo de 2026 e é intransferível, devendo ser solicitada novamente a cada ano letivo.
+- **Vigência:** A bolsa tem vigência exclusiva para o ano letivo de 2027 e é intransferível, devendo ser solicitada novamente a cada ano letivo.
 - **Restrições:** A concessão de bolsas não poderá exceder a um membro por grupo familiar.
 
 ### 1.1. Critérios para Suspensão ou Cancelamento da Bolsa
@@ -58,39 +58,6 @@ A seleção será baseada nas regras deste edital e na condição de vulnerabili
 - A participação ocorrerá em igualdade de condições com os demais candidatos.
 - Após a inscrição, o responsável deverá apresentar laudo médico com o CID para garantir a adaptação da prova.
 
-## 6. Etapas do Processo Seletivo e Matrícula
-
-### 6.1. Inscrições
-- **Divulgação do Edital:** A divulgação ocorrerá no site do colégio (https://www2.colegioamparosurubim.com.br/) a partir de 27 de agosto de 2025.
-- **Quem pode se inscrever:** Alunos que em 2026 irão cursar o 1º ano do Ensino Fundamental (Anos Iniciais), 6º ano do Ensino Fundamental (Anos Finais) e a 1ª Série do Ensino Médio.
-- **Período de Inscrição:** As inscrições serão realizadas pela internet, no site do colégio, de 28 de agosto de 2025 a 07 de setembro de 2025.
-- **Importante:** A inscrição não garante a concessão da bolsa. Recomenda-se que o candidato reserve vaga em outra instituição de ensino.
-
-## 7. Avaliação de Escrita e Redação
-
-- **Data da Avaliação:** A prova ocorrerá em 27 de setembro de 2025, das 08h às 11h, nas instalações do CNSA.
-- **Critérios:** A avaliação terá caráter classificatório. A avaliação socioeconômica será o critério decisivo para a classificação final.
-- **Nota Mínima:** Para ser aprovado para a segunda etapa, o candidato deverá obter nota mínima de 7,0 (sete).
-- **Resultado:** O resultado desta etapa será publicado no site do CNSA no dia 30 de outubro de 2025.
-- **Regras:** Não haverá revisão ou segunda chamada do exame. No dia da prova, o candidato deve estar com o responsável, portar documento oficial com foto, lápis, borracha e caneta azul de corpo transparente.
-
-### Tabela de Tipos de Texto para a Avaliação
-- **1º Ano EF:** Formação de frases completas e interpretação de textos e imagens.
-- **6º Ano EF:** Produção de um Texto Narrativo com início, meio e fim.
-- **1ª Série EM:** Produção de um Texto Dissertativo-argumentativo, com introdução, desenvolvimento, conclusão e proposta de intervenção.
-
-## 8. Segunda Etapa: Atendimento com Assistente Social
-
-- **Agendamento:** Os responsáveis pelos candidatos aprovados na primeira etapa deverão agendar o atendimento com a Assistente Social entre os dias 31 de outubro de 2025 e 03 de novembro de 2025, pelos telefones do CNSA.
-- **Presença:** Apenas um dos pais ou o responsável legal deve comparecer. A presença do aluno não é necessária.
-- **Documentação:** A ficha socioeconômica e os documentos comprobatórios devem ser entregues no dia do atendimento.
-
-## 9. Resultado Final e Matrícula
-
-- **Divulgação:** O resultado final será comunicado por e-mail.
-- **Matrícula:** Alunos aprovados deverão realizar a matrícula para o ano letivo de 2026. Alunos com inadimplência não poderão efetuar a matrícula.
-- **Prazo de Matrícula:** O período para realizar a matrícula da concessão será de 24 de novembro de 2025 a 12 de dezembro de 2025. A não efetivação da matrícula no prazo implica na perda do benefício.
-
 ## 10. Tipos de Bolsa e Turmas Contempladas
 
 - **Tipos:** Bolsas de 100% (integral) e 50% (parcial) sobre o valor da anuidade.
@@ -107,14 +74,7 @@ A seleção será baseada nas regras deste edital e na condição de vulnerabili
 
 ## 14. Prazos e Datas Importantes
 
-- **Publicação do Edital:** 27 de agosto de 2025.
-- **Inscrição no Processo Seletivo:** 28 de agosto a 07 de setembro de 2025.
-- **Avaliação de Escrita/Redação:** 27 de setembro de 2025 (08h às 11h).
-- **Publicação dos Classificados (1ª Etapa):** 31 de outubro de 2025.
-- **Agendamento da Entrevista Social:** 31 de outubro a 03 de novembro de 2025.
-- **Período de Entrevistas Sociais:** 03 a 10 de novembro de 2025.
-- **Divulgação do Resultado Final (por e-mail):** 21 de novembro de 2025.
-- **Período de Matrícula para Bolsistas:** 24 de novembro a 12 de dezembro de 2025.
+- O processo de concessão de bolsas sociais para o ano letivo de 2027 foi encerrado.
 
 ## 15. Proteção de Dados Pessoais (LGPD)
 
@@ -124,9 +84,19 @@ O Colégio Nossa Senhora do Amparo está comprometido com a Lei 13.709/2018 (LGP
 
 A inscrição neste processo implica na aceitação de todas as normas do edital. As bolsas serão concedidas em conformidade com a legislação vigente. Omissões e esclarecimentos serão resolvidos pela Comissão responsável.
 
+## Onde consultar o edital completo e obter mais informações?
+
+Para consultar o Edital 005/2026, verificar a documentação exigida ou esclarecer dúvidas sobre as Bolsas Sociais de Estudo, acesse o site oficial:
+
+https://www2.colegioamparosurubim.com.br/concessao-de-bolsas-sociais/
+
+O atendimento também pode ser solicitado pelos telefones informados no edital:
+
+- WhatsApp: (81) 3634-1402
+- WhatsApp: (81) 98132-1124
+
+Em caso de dúvidas sobre elegibilidade, documentação, renda familiar ou resultado, a orientação é consultar o edital completo e entrar em contato diretamente com o colégio.
+
 # observação: 
 
 Assim que perguntarem sobre as bolsas sinalize que o processo de concessão de bolsas para o ano letivo de 2027 já encerrou, mas prossiga dando as informações
-
----
-Site do edital de bolsas:  https://www2.colegioamparosurubim.com.br/concessao-de-bolsas-sociais/

@@ -12,7 +12,7 @@ metadados:
 
 ## Política de Bolsas Sociais do Colégio Nossa Senhora do Amparo
 
-Este documento apresenta as informações sobre as Bolsas Sociais de Estudo do Colégio Nossa Senhora do Amparo (CNSA), em Surubim-PE, para o ano letivo de 2027, conforme o Edital 005/2026.
+Este documento apresenta as informações sobre as Bolsas Sociais de Estudo do Colégio Nossa Senhora do Amparo (CNSA), em Surubim-PE, para o ano letivo de 2027.
 
 O programa destina-se a candidatos que comprovem situação de vulnerabilidade socioeconômica, conforme os critérios estabelecidos no edital e na legislação aplicável.
 
@@ -50,16 +50,6 @@ Além do critério de renda, o candidato deve cumprir os demais requisitos do ed
 
 O atendimento aos limites de renda não garante a concessão da bolsa. A decisão depende da análise socioeconômica e dos demais critérios de seleção.
 
-## Para quais séries estão disponíveis as bolsas de 2027?
-
-O Edital 005/2026 contempla candidatos às seguintes séries:
-
-- 1º ano do Ensino Fundamental — Anos Iniciais.
-- 6º ano do Ensino Fundamental — Anos Finais.
-- 1ª série do Ensino Médio.
-
-O edital prevê a participação de candidatos que já estudam no Colégio Nossa Senhora do Amparo e de candidatos que desejam ingressar na instituição. Os alunos atuais são avaliados nas mesmas etapas e condições dos demais candidatos, sem benefícios decorrentes de já estudarem no colégio.
-
 ## Como funciona o processo seletivo?
 
 O processo de concessão das bolsas sociais é realizado em etapas:
@@ -73,6 +63,8 @@ O processo de concessão das bolsas sociais é realizado em etapas:
 A inscrição não garante a concessão da bolsa. A comissão pode solicitar informações adicionais e realizar visita domiciliar, quando necessário.
 
 ## Quais foram as datas do processo seletivo de 2027?
+
+- O processo de inscrição para concessão de bolsas para o ano letivo de 2027 já foi encerrado.
 
 Conforme o cronograma do Edital 005/2026:
 
