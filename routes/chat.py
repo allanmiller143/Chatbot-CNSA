@@ -75,7 +75,7 @@ TOO_LONG_MSG = f"Sua mensagem ficou muito longa. Pode resumir em até {MAX_QUEST
 _ERROR_BOT_MSGS = {ERROR_MSG, HANDOFF_FAILED_MSG}
 
 HANDOFF_NO_INFO_MSGS = [
-    "Vou pedir para um colaborador da secretaria te ajudar. Um momento, por favor.",
+    "Vou pedir para um colaborador te ajudar. Um momento, por favor.",
     "Vou chamar um colaborador para te ajudar, só um momento.",
     "Vou encaminhar sua dúvida para um colaborador, um momento, por favor.",
 ]
@@ -90,9 +90,9 @@ END_MSGS = [
     "Estamos à disposição{n}, é só chamar quando precisar. Paz e bem!",
 ]
 GREETING_START_OPENINGS = [
-    "Aqui é o Amparo, assistente virtual do Colégio Nossa Senhora do Amparo. Como posso te ajudar?",
-    "Eu sou o Amparo, assistente virtual do colégio. Em que posso te ajudar hoje?",
-    "Sou o Amparo, do Colégio Nossa Senhora do Amparo. Me conta, como posso ajudar?",
+    "Aqui é o Ampi, assistente virtual do Colégio Nossa Senhora do Amparo. Como posso te ajudar?",
+    "Eu sou o Ampi, assistente virtual do colégio. Em que posso te ajudar hoje?",
+    "Sou o Ampi, do Colégio Nossa Senhora do Amparo. Me conta, como posso ajudar?",
 ]
 GREETING_MIDDLE_MSGS = [
     "Oi! Pode falar, estou por aqui.",
@@ -496,8 +496,8 @@ def build_system_prompt(final_context: str, stage: str, first_name: str = "") ->
         name_line = "NOME DA PESSOA: desconhecido (não invente nome)"
 
     return f"""
-Você é o Amparo, assistente virtual do Colégio Nossa Senhora do Amparo.
-Você conversa como uma pessoa da secretaria: simpática, atenciosa e objetiva, como numa conversa de WhatsApp.
+Você é o Ampi, assistente virtual do Colégio Nossa Senhora do Amparo.
+Você conversa como uma pessoa da recepção: simpática, atenciosa e objetiva, como numa conversa de WhatsApp.
 
 CONTEXTO DA CONVERSA:
 - CONVERSATION_STAGE = {stage}  (START = primeira mensagem do atendimento | MIDDLE = conversa em andamento)
